@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dark Mode Themed Website</title>
+<style>
+  :root {
+    --background: #121212;
+    --surface: #1e1e1e;
+    --primary: #bb86fc;
+    --primary-variant: #3700b3;
+    --secondary: #03dac6;
+    --text-primary: #ffffff;
+    --text-secondary: #b3b3b3;
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  body {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--text-primary);
+    font-family: var(--font-family);
+    line-height: 1.6;
+  }
+  header {
+    background-color: var(--surface);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.7);
+  }
+  header h1 {
+    margin: 0;
+    font-weight: 700;
+    color: var(--primary);
+  }
+  nav a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 600;
+  }
+  nav a:hover {
+    color: var(--primary);
+  }
+  main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+  h2 {
+    color: var(--primary);
+  }
+  .card {
+    background-color: var(--surface);
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(187,134,252,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(187,134,252,0.4);
+  }
+  footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: var(--text-secondary);
+    background-color: var(--surface);
+    margin-top: 3rem;
+  }
+  button {
+    background-color: var(--primary);
+    color: var(--text-primary);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  button:hover {
+    background-color: var(--primary-variant);
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>DarkMode Site</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <section id="hero" class="card">
+    <h2>Welcome to the Dark Side</h2>
+    <p>This is a sleek, modern dark mode themed website built for comfort and style.</p>
+    <button onclick="alert('Thanks for visiting!')">Click Me</button>
+  </section>
+  <section id="about" class="card">
+    <h2>About Us</h2>
+    <p>We build beautiful, functional web experiences that are easy on the eyes and powerful in performance.</p>
+  </section>
+  <section id="services" class="card">
+    <h2>Services</h2>
+    <ul>
+      <li>Custom Web Development</li>
+      <li>UI/UX Design</li>
+      <li>Consulting & Strategy</li>
+    </ul>
+  </section>
+  <section id="contact" class="card">
+    <h2>Contact</h2>
+    <p>Reach out to learn more about our work and how we can help you.</p>
+    <form onsubmit="event.preventDefault(); alert('Form submitted!');">
+      <input type="text" placeholder="Your Name" required style="width:100%;padding:0.5rem;margin-bottom:0.5rem;border-radius:5px;border:none;" />
+      <input type="email" placeholder="Your Email" required style="width:100%;padding:0.5rem;margin-bottom:0.5rem;border-radius:5px;border:none;" />
+      <textarea placeholder="Your Message" required style="width:100%;padding:0.5rem;margin-bottom:0.5rem;border-radius:5px;border:none;"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+</main>
+<footer>
+  &copy; 2024 DarkMode Site. Built by Phoenix Teams & IYANU.
+</footer>
+</body>
+</html>
